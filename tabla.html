@@ -3,60 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <title>Tabla de notas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
 
-<h2>Tabla de notas</h2>
-<h3>Registro de notas de estudiantes</h3>
+<body class="bg-gray-100 p-10 text-gray-800">
 
-<table>
-    <thead>
+<h2 class="text-3xl font-bold mb-2">Tabla de notas</h2>
+<h3 class="mb-6">Registro de notas de estudiantes</h3>
+
+<div class="bg-white rounded-xl shadow-lg p-6">
+    
+<table class="w-full border border-gray-200 rounded-lg overflow-hidden">
+
+    <thead class="bg-indigo-600 text-white">
         <tr>
-            <th>Nombre del estudiante</th>
-            <th>Código</th>
-            <th>Curso</th>
-            <th>Promedio</th>
-            <th>Estado</th>
+            <th class="px-4 py-3 text-left">Nombre del estudiante</th>
+            <th class="px-4 py-3 text-left">Código</th>
+            <th class="px-4 py-3 text-left">Curso</th>
+            <th class="px-4 py-3 text-left">Promedio</th>
+            <th class="px-4 py-3 text-left">Estado</th>
         </tr>
     </thead>
+
     <tbody>
-        <tr>
-            <td>Estudiante_1</td>
-            <td>2025001</td>
-            <td>Programación Web</td>
-            <td>18</td>
-            <td>Aprobado</td>
+
+        <tr class="border-t hover:bg-gray-50">
+            <td class="px-4 py-3">Estudiante_1</td>
+            <td class="px-4 py-3">2025001</td>
+            <td class="px-4 py-3">Programación Web</td>
+            <td class="px-4 py-3 font-semibold">18</td>
+            <td class="px-4 py-3">Aprobado</td>
         </tr>
-        <tr>
-            <td>Estudiante_2</td>
-            <td>2025002</td>
-            <td>Programación Web</td>
-            <td>13</td>
-            <td>Aprobado</td>
+
+        <tr class="border-t hover:bg-gray-50">
+            <td class="px-4 py-3">Estudiante_2</td>
+            <td class="px-4 py-3">2025002</td>
+            <td class="px-4 py-3">Programación Web</td>
+            <td class="px-4 py-3 font-semibold">13</td>
+            <td class="px-4 py-3">Aprobado</td>
         </tr>
-        <tr>
-            <td>Estudiante_3</td>
-            <td>2025003</td>
-            <td>Programación Web</td>
-            <td>10</td>
-            <td>Desaprobado</td>
+
+        <tr class="border-t hover:bg-gray-50">
+            <td class="px-4 py-3">Estudiante_3</td>
+            <td class="px-4 py-3">2025003</td>
+            <td class="px-4 py-3">Programación Web</td>
+            <td class="px-4 py-3 font-semibold">10</td>
+            <td class="px-4 py-3">Desaprobado</td>
         </tr>
-        <tr>
-            <td>Estudiante_4</td>
-            <td>2025004</td>
-            <td>Programación Web</td>
-            <td>16</td>
-            <td>Aprobado</td>
+
+        <tr class="border-t hover:bg-gray-50">
+            <td class="px-4 py-3">Estudiante_4</td>
+            <td class="px-4 py-3">2025004</td>
+            <td class="px-4 py-3">Programación Web</td>
+            <td class="px-4 py-3 font-semibold">16</td>
+            <td class="px-4 py-3">Aprobado</td>
         </tr>
-        <tr>
-            <td>Estudiante_5</td>
-            <td>2025005</td>
-            <td>Programación Web</td>
-            <td>19</td>
-            <td>Aprobado</td>
+
+        <tr class="border-t hover:bg-gray-50">
+            <td class="px-4 py-3">Estudiante_5</td>
+            <td class="px-4 py-3">2025005</td>
+            <td class="px-4 py-3">Programación Web</td>
+            <td class="px-4 py-3 font-semibold">19</td>
+            <td class="px-4 py-3">Aprobado</td>
         </tr>
+
     </tbody>
+
 </table>
+
+</div>
 
 </body>
 </html>
